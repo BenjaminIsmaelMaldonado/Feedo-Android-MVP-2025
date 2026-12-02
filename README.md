@@ -1,4 +1,4 @@
-# 🥗 Feedo — Android MVP (2025)
+# 🥗 Feedo
 
 > **Proyecto Final Integrador — Técnico en Informática**  
 > *Seleccionado para representar a la E.E.S.T. N°3 en la Expo "Hecho en Merlo".*
